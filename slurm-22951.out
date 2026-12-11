@@ -1,0 +1,33 @@
+Intel(R) Parallel Studio XE 2020 Update 2 for Linux*
+Copyright 2009-2020 Intel Corporation.
+Tamaño original:
+  100000 Sample1.fastq
+  100000 Sample2.fastq
+  100000 Sample3.fastq
+  100000 Sample4.fastq
+  400000 total
+
+Recortando los 4 ficheros en paralelo (4 procesos):
+Intel(R) Parallel Studio XE 2020 Update 2 for Linux*
+Copyright 2009-2020 Intel Corporation.
+Intel(R) Parallel Studio XE 2020 Update 2 for Linux*
+Copyright 2009-2020 Intel Corporation.
+Intel(R) Parallel Studio XE 2020 Update 2 for Linux*
+Copyright 2009-2020 Intel Corporation.
+Intel(R) Parallel Studio XE 2020 Update 2 for Linux*
+Copyright 2009-2020 Intel Corporation.
+Sample2.fastq: 100000 líneas -> 5000 líneas (1/20, 1250 lecturas) [PID 1124508 en mendel]
+Sample4.fastq: 100000 líneas -> 5000 líneas (1/20, 1250 lecturas) [PID 1124510 en mendel]
+Sample3.fastq: 100000 líneas -> 5000 líneas (1/20, 1250 lecturas) [PID 1124509 en mendel]
+Sample1.fastq: 100000 líneas -> 5000 líneas (1/20, 1250 lecturas) [PID 1124507 en mendel]
+
+real	0m0.412s
+user	0m1.057s
+sys	0m0.692s
+
+Tamaño final:
+  5000 Sample1.fastq
+  5000 Sample2.fastq
+  5000 Sample3.fastq
+  5000 Sample4.fastq
+ 20000 total
